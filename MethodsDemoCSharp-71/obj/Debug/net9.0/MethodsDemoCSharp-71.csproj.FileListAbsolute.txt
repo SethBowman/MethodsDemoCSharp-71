@@ -1,0 +1,14 @@
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\bin\Debug\net9.0\MethodsDemoCSharp-71.exe
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\bin\Debug\net9.0\MethodsDemoCSharp-71.deps.json
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\bin\Debug\net9.0\MethodsDemoCSharp-71.runtimeconfig.json
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\bin\Debug\net9.0\MethodsDemoCSharp-71.dll
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\bin\Debug\net9.0\MethodsDemoCSharp-71.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\obj\Debug\net9.0\MethodsDemoCSharp-71.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\obj\Debug\net9.0\MethodsDemoCSharp-71.AssemblyInfoInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\obj\Debug\net9.0\MethodsDemoCSharp-71.AssemblyInfo.cs
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\obj\Debug\net9.0\MethodsDemoCSharp-71.csproj.CoreCompileInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\obj\Debug\net9.0\MethodsDemoCSharp-71.dll
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\obj\Debug\net9.0\refint\MethodsDemoCSharp-71.dll
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\obj\Debug\net9.0\MethodsDemoCSharp-71.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\obj\Debug\net9.0\MethodsDemoCSharp-71.genruntimeconfig.cache
+C:\Users\sethb\OneDrive\Desktop\repos\MethodsDemoCSharp-71\MethodsDemoCSharp-71\obj\Debug\net9.0\ref\MethodsDemoCSharp-71.dll
